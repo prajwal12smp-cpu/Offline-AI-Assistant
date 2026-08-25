@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\prajw\Downloads\offline-ai-classroom-main\backend\venv
+set VIRTUAL_ENV=D:\lenovo_807399\user\Desktop\Offline-AI-Assistant - Copy\backend\venv
 
 if not defined PROMPT set PROMPT=$P$G
 

@@ -1,8 +1,15 @@
 @echo off
-echo Starting Backend Server...
-start "Backend Server" cmd /k "cd /d %~dp0backend && .\venv\Scripts\python.exe -m pip install -r requirements.txt && .\venv\Scripts\python.exe -m uvicorn main:app --reload"
+set "PATH=C:\nodejs;%PATH%"
 
-echo Starting Frontend Server...
-start "Frontend Server" cmd /k "cd /d %~dp0smart-study-hub && npm run dev"
+echo Starting Backend Server (FastAPI on http://localhost:8000)...
+start "Backend Server" cmd /k "cd /d %~dp0backend && .\venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8000"
 
-echo Both servers are starting in separate windows.
+echo Starting Frontend Server (Vite on http://localhost:8080)...
+start "Frontend Server" cmd /k "cd /d %~dp0frontend && npm run dev"
+
+echo ===================================================
+echo Both servers are launching in separate windows!
+echo Backend:  http://localhost:8000
+echo Frontend: http://localhost:8080
+echo ===================================================
+
