@@ -1,20 +1,21 @@
-from pydantic import BaseModel, EmailStr
+from pydantic import BaseModel
+
 from typing import List, Optional
 
 class UserCreate(BaseModel):
     name: str
-    email: EmailStr
+    email: str
     password: str
     role: str = "student"
 
 class UserLogin(BaseModel):
-    email: EmailStr
+    email: str
     password: str
 
 class UserResponse(BaseModel):
     id: str
     name: str
-    email: EmailStr
+    email: str
     role: str
 
     class Config:

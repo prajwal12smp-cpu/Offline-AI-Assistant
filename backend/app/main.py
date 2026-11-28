@@ -3,8 +3,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
-from app.api.routers import auth, chat, materials, quizzes
-from app.db.database import engine, Base
+from .api.routers import auth, chat, materials, quizzes
+from .db.database import engine, Base
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
@@ -20,9 +20,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Create data dir and serve static files for download/view
-os.makedirs("data", exist_ok=True)
-app.mount("/files", StaticFiles(directory="data"), name="files")
+# Create data dir (inside backend) and serve static files for download/view
+import os
+
+data_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data"))
+os.makedirs(data_dir, exist_ok=True)
+app.mount("/files", StaticFiles(directory=data_dir), name="files")
 
 # Include routers
 app.include_router(auth.router)

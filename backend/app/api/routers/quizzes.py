@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from typing import Optional, List
 import json
-from app.db.database import get_db
-from app.db.models import Quiz, User
-from app.schemas.schemas import QuizCreate, QuizResponse
-from app.core.security import get_current_teacher, get_current_user
+from ...db.database import get_db
+from ...db.models import Quiz, User
+from ...schemas.schemas import QuizCreate, QuizResponse
+from ...core.security import get_current_teacher, get_current_user
 
 router = APIRouter(tags=["quizzes"])
 

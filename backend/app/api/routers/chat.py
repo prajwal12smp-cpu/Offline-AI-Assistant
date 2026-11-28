@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, BackgroundTasks
 from sqlalchemy.orm import Session
 import ollama
 import time
-from app.db.database import get_db, SessionLocal
-from app.db.models import ChatHistory
-from app.schemas.schemas import ChatRequest
-from app.core.chroma import collection
+from ...db.database import get_db, SessionLocal
+from ...db.models import ChatHistory
+from ...schemas.schemas import ChatRequest
+from ...core.chroma import collection
 
 router = APIRouter(tags=["chat"])
 

@@ -4,15 +4,7 @@ import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { api } from "@/lib/api";
 import { useAuth } from "@/context/AuthContext";
-import {
-  Beaker,
-  Calculator,
-  Globe,
-  BookOpen,
-  MessageSquare,
-  Search,
-  Clock,
-} from "lucide-react";
+import { Beaker, Calculator, Globe, BookOpen, MessageSquare, Search, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TeacherResources } from "@/components/TeacherResources";
 
@@ -55,9 +47,7 @@ export default function StudentDashboard() {
         console.error("Failed to load recent searches:", err);
       }
     };
-    if (user?.id) {
-      loadRecentSearches();
-    }
+    if (user?.id) loadRecentSearches();
   }, [user?.id]);
 
   return (
@@ -105,7 +95,6 @@ export default function StudentDashboard() {
             <Clock className="h-5 w-5 text-primary" />
             <h2 className="text-lg font-semibold">Chat History by Subject</h2>
           </div>
-          
           <div className="grid md:grid-cols-2 gap-6">
             {subjects.map((s) => {
               const searches = recentSearches[s.name] || [];
@@ -122,7 +111,7 @@ export default function StudentDashboard() {
                         <Link
                           key={i}
                           to={`/chat?subject=${subjectId}&q=${encodeURIComponent(q)}`}
-                          className="flex items-center gap-3 px-3 py-2 rounded-md bg-background/50 hover:bg-accent/40 transition-colors text-sm"
+                          className="flex items-center gap-3 px-3 py-2 rounded-md bg-background/5 hover:bg-accent/40 transition-colors text-sm"
                         >
                           <Search className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
                           <span className="truncate text-muted-foreground hover:text-foreground transition-colors">{q}</span>
@@ -135,10 +124,10 @@ export default function StudentDashboard() {
                 </div>
               );
             })}
-          <TeacherResources />
-</div>
+          </div>
           {/* Teacher uploaded notes */}
-        <TeacherResources />
+          <TeacherResources />
+        </motion.div>
       </div>
     </DashboardLayout>
   );
