@@ -14,6 +14,7 @@ import {
   Clock,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { TeacherResources } from "@/components/TeacherResources";
 
 const subjects = [
   { name: "Science", icon: Beaker, color: "bg-zinc-800/60 border border-zinc-600/30 group-hover:border-zinc-400/50", path: "/chat?subject=science" },
@@ -134,8 +135,10 @@ export default function StudentDashboard() {
                 </div>
               );
             })}
-          </div>
-        </motion.div>
+          <TeacherResources />
+</div>
+          {/* Teacher uploaded notes */}
+        <TeacherResources />
       </div>
     </DashboardLayout>
   );

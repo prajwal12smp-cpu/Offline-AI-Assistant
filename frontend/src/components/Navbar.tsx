@@ -36,6 +36,11 @@ export function Navbar() {
           </div>
           <span className="gradient-text">SmartClass AI</span>
         </Link>
+        {/* System status badge */}
+        <span className="ml-4 flex items-center gap-1 text-sm text-green-400">
+          <span className="h-2 w-2 bg-green-500 rounded-full animate-pulse"></span>
+          Offline AI: Active
+        </span>
 
         <div className="hidden md:flex items-center gap-1">
           {navLinks.map((link) => (

@@ -27,6 +27,11 @@ export function DashboardSidebar() {
           </div>
           <span className="gradient-text text-sm">SmartClass AI</span>
         </Link>
+        {/* System status badge */}
+        <span className="ml-4 flex items-center gap-1 text-sm text-green-400">
+          <span className="h-2 w-2 bg-green-500 rounded-full animate-pulse"></span>
+          Offline AI: Active
+        </span>
       </div>
       <nav className="flex-1 p-3 space-y-1">
         {links.map((link) => {
