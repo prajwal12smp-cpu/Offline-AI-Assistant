@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python virtual environment
+backend/venv/
+
+# ChromaDB runtime storage
+backend/chroma_db_store/
+
+# SQLite runtime database
+backend/classroom_data.db
