@@ -159,17 +159,28 @@ Add application screenshots here as the interface is finalized.
 Suggested screenshots:
 
 - Login page
+
+<img width="959" height="535" alt="3" src="https://github.com/user-attachments/assets/4a24e358-218c-4cc7-8416-93c7d35d9e80" />
+
+
 - Student dashboard
+
+<img width="958" height="535" alt="4" src="https://github.com/user-attachments/assets/538c183a-3d67-4b76-beda-9f820121a89c" />
+
 - Teacher/Admin dashboard
+
+  
 - Student chat interface
+
+<img width="959" height="535" alt="5" src="https://github.com/user-attachments/assets/03551826-6a98-445e-ad76-0812eca4178e" />
+
+
 - PDF upload and processing
+
+<img width="959" height="534" alt="6" src="https://github.com/user-attachments/assets/3e7b4ea0-16a0-45a7-93ba-c58fc28b36a6" />
+
 - AI-generated answer with retrieved context
 
-Example:
-
-```markdown
-![Student dashboard](screenshots/student-dashboard.png)
-```
 
 ---
 
